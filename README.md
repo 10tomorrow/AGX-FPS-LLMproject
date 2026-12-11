@@ -5,6 +5,7 @@ AGX 多人爆破 Python Agent，适用于 `rsi-fps-5.5` 比赛合同。
 - 比赛提交包位于 [submissions/AGX-FPS-rsi-5.5.zip](submissions/AGX-FPS-rsi-5.5.zip)。
 - 策略源码位于 [agent](agent)。地图数据和本地工具分别位于 [data](data)、[tools](tools)、[calibrate](calibrate) 和 [sim](sim)。
 - 比赛运行时读取平台公开的导航观察。本地地图数据用于分析和近似优化。
+- 后续更新和参赛版本记录见 [agent.md](agent.md)。
 
 以下保留工具包的使用说明，其中的最小策略描述适用于原始示例。
 
